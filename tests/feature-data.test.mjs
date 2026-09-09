@@ -28,23 +28,22 @@ describe("Feature Data & Resolver Tests", () => {
 		const config = {
 			enable: true,
 			categories: [],
-			disabledKeys: ["folkpatch"],
+			disabledKeys: ["bupt-scs-courses"],
 		};
 		const resolved = resolveProjectsData(config);
-		assert.ok(resolved.some((p) => p.key === "shirone"));
-		assert.ok(resolved.some((p) => p.key === "kernelpatch"));
-		assert.ok(!resolved.some((p) => p.key === "folkpatch"));
+		assert.ok(resolved.some((p) => p.key === "studyos"));
+		assert.ok(!resolved.some((p) => p.key === "bupt-scs-courses"));
 	});
 
 	it("resolveSkillsData applies disabledNames correctly", () => {
 		const config = {
 			enable: true,
 			categories: [],
-			disabledNames: ["PHP"],
+			disabledNames: ["CMake"],
 		};
 		const resolved = resolveSkillsData(config);
-		assert.ok(resolved.some((s) => s.name === "TypeScript"));
-		assert.ok(!resolved.some((s) => s.name === "PHP"));
+		assert.ok(resolved.some((s) => s.name === "Flutter"));
+		assert.ok(!resolved.some((s) => s.name === "CMake"));
 	});
 
 	it("resolveTimelineData applies disabledTitles and order correctly", () => {
