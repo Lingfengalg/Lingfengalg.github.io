@@ -4,7 +4,7 @@ published: 2026-09-09
 description: 介绍我的学习背景、技术方向与正在开发的 StudyOS。
 tags: [北京邮电大学, Flutter, Python, StudyOS]
 category: 关于我
-pinned: true
+pinned: false
 draft: false
 comment: true
 ---
@@ -17,7 +17,7 @@ comment: true
 
 ### Flutter 与 Dart
 
-我使用 Flutter 开发桌面端和跨平台应用，关注状态管理、网络通信、数据可视化以及 Windows 客户端体验。目前最主要的实践项目是 [StudyOS](https://github.com/Lingfengalg/StudyOS)。
+我使用 Flutter 开发桌面端和跨平台应用，关注状态管理、网络通信、数据可视化以及 Windows 客户端体验。其中一个实践项目是 [StudyOS](https://github.com/Lingfengalg/StudyOS)。
 
 ### Python 与 FastAPI
 

@@ -4,7 +4,7 @@
 
 我喜欢把学习中遇到的问题做成真正可用的工具，也会在这里整理开发笔记、项目复盘和校园生活。这个博客是我在互联网上的一块个人空间，希望留下那些值得长期保存的思考与作品。
 
-::github{repo="Lingfengalg/StudyOS"}
+[近期开发手记](/posts/projects/) · [项目目录](/projects/)
 
 ## 技术方向
 
@@ -24,9 +24,9 @@
 
 桌面优先的综合学习系统，采用 **Flutter Windows 客户端 + FastAPI 本地后端 + SQLite 数据库**。项目围绕今日学习、AI 助手、错题整理、成绩分析、备考专项与复盘计划组织功能。
 
-### BUPT-SCS-Courses
+### 近期开发
 
-北京邮电大学计算机学院选修课资料与经验指引，希望让课程信息更容易检索和参考。
+[析知与课程工作台](/posts/course-tools/)覆盖数学分析、线性代数、建模与 C 语言。[MemoFlow](/posts/study-tools/)探索渐进阅读和间隔复习。我也参与了北邮雏雁计划团队的 [MARS 智能收纳实验](/posts/mars-notes/)，并在做历史人文智能体[《烽火传书》](/posts/local-tools/)。
 
 ## 关于本站
 
